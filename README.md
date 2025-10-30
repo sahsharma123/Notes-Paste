@@ -2,6 +2,8 @@
 
 **Notes-Paste** is a clean and functional notes management web app built with **React + Vite**, styled using **Tailwind CSS**, and powered by **Redux** for state management.
 
+🌐 **Live Demo:** [https://notes-paste.vercel.app](https://notes-paste.vercel.app)
+
 ---
 
 ## 🚀 Features
