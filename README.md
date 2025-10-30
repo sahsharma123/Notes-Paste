@@ -47,9 +47,13 @@
 
 ## 📸 Screenshots (optional)
 
-> Add screenshots or a short demo GIF here to show your UI!
+<p align="center">
+  <img src="Screenshot 2025-10-30 214718.png" width="45%" />
+  <img src="Screenshot 2025-10-30 214745.png" width="45%" />
+</p>
 
 ---
+
 
 ## 💡 Future Improvements
 
